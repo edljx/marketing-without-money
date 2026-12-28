@@ -209,6 +209,7 @@ services:
 | Tool | Type | Notes |
 |------|------|-------|
 | **Buffer** | Freemium | 3 channels free |
+| **Sofia** | Freemium | 4 posts per network per month, with WhatsApp photo intake |
 | **Typefully** | Freemium | Twitter-focused |
 | **Mastodon** 🆓 | Self-hosted social | Alternative to Twitter |
 
